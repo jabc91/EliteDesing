@@ -1,0 +1,264 @@
+/* =========================
+   RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   VARIABLES (COLORES PRO)
+========================= */
+:root {
+  --primary: #0f172a;
+  --accent: #6366f1;
+  --accent-soft: #818cf8;
+  --bg: #0b0f1a;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(12px);
+  background: rgba(11, 15, 26, 0.6);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  z-index: 1000;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #fff;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  text-align: center;
+  padding: 6rem 2rem 5rem;
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  max-width: 700px;
+  margin: 0 auto 1rem;
+}
+
+.hero p {
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+
+/* =========================
+   BOTÓN
+========================= */
+.btn {
+  display: inline-block;
+  padding: 0.9rem 2rem;
+  background: linear-gradient(135deg, var(--accent), var(--accent-soft));
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 999px;
+  transition: 0.3s;
+  box-shadow: 0 10px 30px rgba(99,102,241,0.3);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(99,102,241,0.5);
+}
+
+/* =========================
+   SECCIONES
+========================= */
+.section {
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.section.dark {
+  background: rgba(255,255,255,0.03);
+  border-top: 1px solid rgba(255,255,255,0.05);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.section p {
+  color: var(--muted);
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* =========================
+   STATS
+========================= */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin-top: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.stat h3 {
+  font-size: 2rem;
+  color: var(--accent);
+}
+
+.stat p {
+  color: var(--muted);
+}
+
+/* =========================
+   SERVICES (CARDS)
+========================= */
+.services {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: rgba(255,255,255,0.03);
+  padding: 2rem;
+  border-radius: 20px;
+  flex: 1 1 250px;
+  transition: 0.3s;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: rgba(255,255,255,0.06);
+}
+
+/* =========================
+   PROCESS
+========================= */
+.process {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.step {
+  max-width: 250px;
+}
+
+.step span {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.step h3 {
+  margin: 0.5rem 0;
+}
+
+.step p {
+  color: var(--muted);
+}
+
+/* =========================
+   CEO
+========================= */
+#ceo span {
+  display: block;
+  margin-top: 1rem;
+  color: var(--accent-soft);
+  font-weight: 600;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  background: #020617;
+  padding: 2rem;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .services,
+  .process,
+  .stats {
+    flex-direction: column;
+    align-items: center;
+  }
+}
